@@ -7,3 +7,4 @@
 - [2026-11-25T09:54:00+05:30] **Sanjay**: Create master stylesheet smart-canteen.css
 - [2026-11-25T16:00:00+05:30] **Rudra**: Create categories table migration
 - [2026-11-25T22:06:00+05:30] **Sanjay**: Define CSS root color variables and typography
+- [2026-11-26T04:12:00+05:30] **Rudra**: Create food_items migration with foreign key
