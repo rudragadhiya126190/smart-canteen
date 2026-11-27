@@ -14,3 +14,4 @@
 - [2026-11-27T04:36:00+05:30] **Rudra**: Create order_items migration for order details
 - [2026-11-27T10:42:00+05:30] **Sanjay**: Build dark obsidian owner sidebar styling
 - [2026-11-27T16:48:00+05:30] **Rudra**: Add User Eloquent model and orders relationship
+- [2026-11-27T22:54:00+05:30] **Sanjay**: Create reusable layouts/app.blade.php
