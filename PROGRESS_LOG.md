@@ -12,3 +12,4 @@
 - [2026-11-26T16:24:00+05:30] **Rudra**: Create orders table migration with token number
 - [2026-11-26T22:30:00+05:30] **Sanjay**: Design glassmorphic navbar and brand logo
 - [2026-11-27T04:36:00+05:30] **Rudra**: Create order_items migration for order details
+- [2026-11-27T10:42:00+05:30] **Sanjay**: Build dark obsidian owner sidebar styling
