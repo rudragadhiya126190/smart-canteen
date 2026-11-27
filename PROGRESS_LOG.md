@@ -15,3 +15,4 @@
 - [2026-11-27T10:42:00+05:30] **Sanjay**: Build dark obsidian owner sidebar styling
 - [2026-11-27T16:48:00+05:30] **Rudra**: Add User Eloquent model and orders relationship
 - [2026-11-27T22:54:00+05:30] **Sanjay**: Create reusable layouts/app.blade.php
+- [2026-11-28T05:00:00+05:30] **Rudra**: Add Category model with foodItems relationship
