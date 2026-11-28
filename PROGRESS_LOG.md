@@ -17,3 +17,4 @@
 - [2026-11-27T22:54:00+05:30] **Sanjay**: Create reusable layouts/app.blade.php
 - [2026-11-28T05:00:00+05:30] **Rudra**: Add Category model with foodItems relationship
 - [2026-11-28T11:06:00+05:30] **Sanjay**: Add toast alert container and auto-dismiss JS
+- [2026-11-28T17:12:00+05:30] **Rudra**: Add FoodItem model and category belongsTo
