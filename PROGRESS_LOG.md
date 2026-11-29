@@ -20,3 +20,4 @@
 - [2026-11-28T17:12:00+05:30] **Rudra**: Add FoodItem model and category belongsTo
 - [2026-11-28T23:18:00+05:30] **Sanjay**: Build split-card auth/login.blade.php UI
 - [2026-11-29T05:24:00+05:30] **Rudra**: Add Order and OrderItem models with casts
+- [2026-11-29T11:30:00+05:30] **Sanjay**: Add password visibility eye-toggle script
