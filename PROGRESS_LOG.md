@@ -23,3 +23,4 @@
 - [2026-11-29T11:30:00+05:30] **Sanjay**: Add password visibility eye-toggle script
 - [2026-11-29T17:36:00+05:30] **Rudra**: Seed default owner and student accounts
 - [2026-11-29T23:42:00+05:30] **Sanjay**: Add demo credential helper chips on login
+- [2026-11-30T05:48:00+05:30] **Rudra**: Seed initial canteen food categories
