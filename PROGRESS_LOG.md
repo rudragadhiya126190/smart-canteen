@@ -29,3 +29,4 @@
 - [2026-12-01T00:06:00+05:30] **Sanjay**: Create reusable layouts/owner.blade.php shell
 - [2026-12-01T06:12:00+05:30] **Rudra**: Implement RoleMiddleware for student and owner
 - [2026-12-01T12:18:00+05:30] **Sanjay**: Add active route highlighting in owner sidebar
+- [2026-12-01T18:24:00+05:30] **Rudra**: Register role middleware alias in bootstrap/app.php
