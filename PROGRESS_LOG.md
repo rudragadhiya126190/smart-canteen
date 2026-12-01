@@ -27,3 +27,4 @@
 - [2026-11-30T11:54:00+05:30] **Sanjay**: Build student auth/register.blade.php screen
 - [2026-11-30T18:00:00+05:30] **Rudra**: Seed sample food items for testing
 - [2026-12-01T00:06:00+05:30] **Sanjay**: Create reusable layouts/owner.blade.php shell
+- [2026-12-01T06:12:00+05:30] **Rudra**: Implement RoleMiddleware for student and owner
