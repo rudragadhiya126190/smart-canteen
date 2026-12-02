@@ -32,3 +32,4 @@
 - [2026-12-01T18:24:00+05:30] **Rudra**: Register role middleware alias in bootstrap/app.php
 - [2026-12-02T00:30:00+05:30] **Sanjay**: Design mobile offcanvas toggle for owner menu
 - [2026-12-02T06:36:00+05:30] **Rudra**: Create AuthController with login and register
+- [2026-12-02T12:42:00+05:30] **Sanjay**: Build owner/dashboard.blade.php KPI stat cards
