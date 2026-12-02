@@ -31,3 +31,4 @@
 - [2026-12-01T12:18:00+05:30] **Sanjay**: Add active route highlighting in owner sidebar
 - [2026-12-01T18:24:00+05:30] **Rudra**: Register role middleware alias in bootstrap/app.php
 - [2026-12-02T00:30:00+05:30] **Sanjay**: Design mobile offcanvas toggle for owner menu
+- [2026-12-02T06:36:00+05:30] **Rudra**: Create AuthController with login and register
