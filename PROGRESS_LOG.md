@@ -36,3 +36,4 @@
 - [2026-12-02T18:48:00+05:30] **Rudra**: Add role-based redirect after login
 - [2026-12-03T00:54:00+05:30] **Sanjay**: Style recent orders table and empty state
 - [2026-12-03T07:00:00+05:30] **Rudra**: Implement secure logout with session invalidation
+- [2026-12-03T13:06:00+05:30] **Sanjay**: Build owner/categories/index.blade.php UI
