@@ -37,3 +37,4 @@
 - [2026-12-03T00:54:00+05:30] **Sanjay**: Style recent orders table and empty state
 - [2026-12-03T07:00:00+05:30] **Rudra**: Implement secure logout with session invalidation
 - [2026-12-03T13:06:00+05:30] **Sanjay**: Build owner/categories/index.blade.php UI
+- [2026-12-03T19:12:00+05:30] **Rudra**: Configure protected route groups in routes/web.php
