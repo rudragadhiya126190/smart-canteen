@@ -35,3 +35,4 @@
 - [2026-12-02T12:42:00+05:30] **Sanjay**: Build owner/dashboard.blade.php KPI stat cards
 - [2026-12-02T18:48:00+05:30] **Rudra**: Add role-based redirect after login
 - [2026-12-03T00:54:00+05:30] **Sanjay**: Style recent orders table and empty state
+- [2026-12-03T07:00:00+05:30] **Rudra**: Implement secure logout with session invalidation
