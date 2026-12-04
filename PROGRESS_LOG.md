@@ -42,3 +42,4 @@
 - [2026-12-04T07:24:00+05:30] **Rudra**: Create Owner DashboardController with live KPIs
 - [2026-12-04T13:30:00+05:30] **Sanjay**: Style category edit and delete confirmation modals
 - [2026-12-04T19:36:00+05:30] **Rudra**: Add today orders and revenue queries
+- [2026-12-05T01:42:00+05:30] **Sanjay**: Build owner/food-items/index.blade.php table
