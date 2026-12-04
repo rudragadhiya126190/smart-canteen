@@ -39,3 +39,4 @@
 - [2026-12-03T13:06:00+05:30] **Sanjay**: Build owner/categories/index.blade.php UI
 - [2026-12-03T19:12:00+05:30] **Rudra**: Configure protected route groups in routes/web.php
 - [2026-12-04T01:18:00+05:30] **Sanjay**: Add icon picker presets in category modal
+- [2026-12-04T07:24:00+05:30] **Rudra**: Create Owner DashboardController with live KPIs
