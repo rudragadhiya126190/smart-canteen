@@ -41,3 +41,4 @@
 - [2026-12-04T01:18:00+05:30] **Sanjay**: Add icon picker presets in category modal
 - [2026-12-04T07:24:00+05:30] **Rudra**: Create Owner DashboardController with live KPIs
 - [2026-12-04T13:30:00+05:30] **Sanjay**: Style category edit and delete confirmation modals
+- [2026-12-04T19:36:00+05:30] **Rudra**: Add today orders and revenue queries
