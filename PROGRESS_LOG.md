@@ -44,3 +44,4 @@
 - [2026-12-04T19:36:00+05:30] **Rudra**: Add today orders and revenue queries
 - [2026-12-05T01:42:00+05:30] **Sanjay**: Build owner/food-items/index.blade.php table
 - [2026-12-05T07:48:00+05:30] **Rudra**: Create Owner CategoryController CRUD actions
+- [2026-12-05T13:54:00+05:30] **Sanjay**: Add food thumbnail preview and veg badges
