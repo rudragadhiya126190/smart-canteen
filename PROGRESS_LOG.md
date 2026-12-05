@@ -46,3 +46,4 @@
 - [2026-12-05T07:48:00+05:30] **Rudra**: Create Owner CategoryController CRUD actions
 - [2026-12-05T13:54:00+05:30] **Sanjay**: Add food thumbnail preview and veg badges
 - [2026-12-05T20:00:00+05:30] **Rudra**: Add category active status toggle endpoint
+- [2026-12-06T02:06:00+05:30] **Sanjay**: Style add/edit food modals with image preview JS
