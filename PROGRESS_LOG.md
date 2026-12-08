@@ -57,3 +57,4 @@
 - [2026-12-08T02:54:00+05:30] **Sanjay**: Style circular category scroll strip
 - [2026-12-08T09:00:00+05:30] **Rudra**: Add 1-click availability toggle endpoint
 - [2026-12-08T15:06:00+05:30] **Sanjay**: Add quick filter chip active states
+- [2026-12-08T21:12:00+05:30] **Rudra**: Add 1-click featured dish toggle endpoint
