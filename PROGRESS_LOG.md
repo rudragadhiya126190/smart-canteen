@@ -59,3 +59,4 @@
 - [2026-12-08T15:06:00+05:30] **Sanjay**: Add quick filter chip active states
 - [2026-12-08T21:12:00+05:30] **Rudra**: Add 1-click featured dish toggle endpoint
 - [2026-12-09T03:18:00+05:30] **Sanjay**: Build responsive dish card grid layout
+- [2026-12-09T09:24:00+05:30] **Rudra**: Implement food item deletion with storage cleanup
