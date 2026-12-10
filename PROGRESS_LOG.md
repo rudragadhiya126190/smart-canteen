@@ -66,3 +66,4 @@
 - [2026-12-10T09:48:00+05:30] **Rudra**: Add category filter query on student menu
 - [2026-12-10T15:54:00+05:30] **Sanjay**: Add zero-shift ADD and quantity stepper CSS
 - [2026-12-10T22:00:00+05:30] **Rudra**: Add veg, under 50, and bestseller quick filters
+- [2026-12-11T04:06:00+05:30] **Sanjay**: Build floating bottom mini-cart bar UI
