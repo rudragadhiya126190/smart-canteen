@@ -68,3 +68,4 @@
 - [2026-12-10T22:00:00+05:30] **Rudra**: Add veg, under 50, and bestseller quick filters
 - [2026-12-11T04:06:00+05:30] **Sanjay**: Build floating bottom mini-cart bar UI
 - [2026-12-11T10:12:00+05:30] **Rudra**: Separate in-stock and out-of-stock dishes
+- [2026-12-11T16:18:00+05:30] **Sanjay**: Create cart summary modal markup
