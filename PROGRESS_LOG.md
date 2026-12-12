@@ -72,3 +72,4 @@
 - [2026-12-11T22:24:00+05:30] **Rudra**: Create Student CartController for session cart
 - [2026-12-12T04:30:00+05:30] **Sanjay**: Wire AJAX fetch calls for cart summary
 - [2026-12-12T10:36:00+05:30] **Rudra**: Implement cart add endpoint with stock sync
+- [2026-12-12T16:42:00+05:30] **Sanjay**: Add live subtotal update in mini-cart bar
