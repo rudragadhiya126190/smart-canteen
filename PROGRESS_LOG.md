@@ -75,3 +75,4 @@
 - [2026-12-12T16:42:00+05:30] **Sanjay**: Add live subtotal update in mini-cart bar
 - [2026-12-12T22:48:00+05:30] **Rudra**: Add cart increment and decrement AJAX routes
 - [2026-12-13T04:54:00+05:30] **Sanjay**: Style split-card UPI checkout screen
+- [2026-12-13T11:00:00+05:30] **Rudra**: Add cart item remove and clear endpoints
