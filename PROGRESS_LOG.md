@@ -83,3 +83,4 @@
 - [2026-12-14T17:30:00+05:30] **Sanjay**: Style horizontal live order progress stepper
 - [2026-12-14T23:36:00+05:30] **Rudra**: Add checkout validation and token generation
 - [2026-12-15T05:42:00+05:30] **Sanjay**: Add printable digital receipt table styling
+- [2026-12-15T11:48:00+05:30] **Rudra**: Store orders and order_items in database transaction
